@@ -778,6 +778,8 @@ window.addEventListener('hashchange',()=>{
 (function boot(){
   const v=(location.hash||'').replace('#/','');
   if(views[v]) V=v;
+  const q=new URLSearchParams(location.search);
+  if(q.get('demo')==='1' && !S.periods.length){ seedDemo(); return; }
   render();
 })();
 </script>
