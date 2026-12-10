@@ -18,7 +18,7 @@ html,body{margin:0;padding:0}
 body{
   font-family:"Noto Sans TC","PingFang TC","Hiragino Sans CNS","Microsoft JhengHei",-apple-system,system-ui,sans-serif;
   background:linear-gradient(180deg,#fff7f9 0%,#fdf1f4 100%);
-  color:var(--ink); line-height:1.6; min-height:100vh;
+  color:var(--ink); line-height:1.6; min-height:100vh; overflow-x:hidden;
   -webkit-font-smoothing:antialiased;
 }
 a{color:var(--rose);text-decoration:none}
@@ -121,6 +121,9 @@ footer.foot{text-align:center;color:var(--sub);font-size:12px;padding:12px 0 8px
 }
 @media (max-width:560px){
   .wrap{padding:14px 12px 90px}
+  nav.tabs{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;width:100%}
+  nav.tabs button{flex:0 0 auto}
+  header.top{gap:8px}
   .brand h1{font-size:18px}
   nav.tabs button{padding:7px 11px;font-size:13px}
   .stat .v{font-size:22px}
