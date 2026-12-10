@@ -278,17 +278,17 @@ views.today=function(){
 
   return `
   <section class="hero">
-    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XO0bbcrmYojOEGxC2ZRcqet3nag" alt="晨光窗台：熱可可、月曆與粉色康乃馨">
+    <img src="assets/hero.webp" alt="晨光窗台：熱可可、月曆與粉色康乃馨">
     <div class="hero-txt">
       <h2>姨媽app</h2>
       <p>把身體的節律，溫柔地記下來</p>
     </div>
   </section>
 
-  ${!last?`<div class="card"><img class="emptypic" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DxQxb3HuHoEnnKxncJHc3QQlnPb" alt="蜷在粉紅毛毯上熟睡的小貓"><p class="empty">還沒有任何紀錄。從下方「記錄」新增第一次月經開始日，<br>姨媽app 就會替你推算接下來每一次。</p><div class="row" style="justify-content:center"><button class="btn" onclick="go('log')">開始記錄</button></div></div>`:''}
+  ${!last?`<div class="card"><img class="emptypic" src="assets/cat.webp" alt="蜷在粉紅毛毯上熟睡的小貓"><p class="empty">還沒有任何紀錄。從下方「記錄」新增第一次月經開始日，<br>姨媽app 就會替你推算接下來每一次。</p><div class="row" style="justify-content:center"><button class="btn" onclick="go('log')">開始記錄</button></div></div>`:''}
 
   <div class="card">
-    <img class="banner" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X9R0bOJMuoPaPVxLfrFc1SHbnyc" alt="清晨窗邊的床與晨光">
+    <img class="banner" src="assets/window.webp" alt="清晨窗邊的床與晨光">
     <h2><span class="dot"></span>今日總覽 <span class="phase ${ph.cls}">${ph.name}</span></h2>
     <p style="margin:0 0 14px;font-size:15px">${statusLine}</p>
     <div class="grid g3">
@@ -358,7 +358,7 @@ views.calendar=function(){
   const wd=['日','一','二','三','四','五','六'];
   const t=today();
   return `
-  <div class="banner"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KXxXbyZo4ob260x2cakcNuaTnKh" alt="桌上月曆、小雛菊與花茶"></div>
+  <div class="banner"><img src="assets/calendar.webp" alt="桌上月曆、小雛菊與花茶"></div>
   <div class="card">
     <div class="cal-head">
       <button class="btn small flat" onclick="calMove(-1)">‹ 上個月</button>
@@ -419,7 +419,7 @@ views.log=function(){
   const todayS=today();
   const p=sortedPeriods().slice(-8).reverse();
   return `
-  <div class="banner"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RtPwbccrkoMDpax6FXzclyJMnGh" alt="翻開的手帳、彩色鉛筆與熱茶"></div>
+  <div class="banner"><img src="assets/log.webp" alt="翻開的手帳、彩色鉛筆與熱茶"></div>
   <div class="card">
     <h2><span class="dot"></span>新增／結束經期</h2>
     <div class="grid g3">
@@ -510,7 +510,7 @@ views.stats=function(){
   }
 
   return `
-  <div class="banner"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JYvFb78HeoIPb2xrKEucZXnknEf" alt="粉與薄荷色水彩波浪，如體溫起伏"></div>
+  <div class="banner"><img src="assets/stats.webp" alt="粉與薄荷色水彩波浪，如體溫起伏"></div>
   <div class="card">
     <h2><span class="dot"></span>週期分析</h2>
     <p style="margin:0 0 12px;font-size:14.5px">${summary}</p>
@@ -600,7 +600,7 @@ views.pads=function(){
   PADS.forEach(p=>{const pp=p.price/p.pcs;byBand[p.band]=Math.min(byBand[p.band]||9e9,pp);});
 
   return `
-  <div class="banner"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KASqbRtc1oWeLWx8iBocw0ebn9g" alt="夕陽下的棉花田"></div>
+  <div class="banner"><img src="assets/cotton.webp" alt="夕陽下的棉花田"></div>
   <div class="card">
     <h2><span class="dot"></span>衛生棉性價比比較</h2>
     <p class="hint" style="margin:0 0 12px">
